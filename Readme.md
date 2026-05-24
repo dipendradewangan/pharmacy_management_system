@@ -1,0 +1,1 @@
+This is pharmacy management system
